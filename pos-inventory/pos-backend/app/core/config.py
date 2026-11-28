@@ -54,6 +54,15 @@ class Settings(BaseSettings):
     
     # SAP Business One Service Layer
     SAP_SERVICE_LAYER_URL: str
+
+    @field_validator("SAP_SERVICE_LAYER_URL")
+    @classmethod
+    def clean_sap_service_layer_url(cls, v: str) -> str:
+        """Strip trailing slashes and /Login if present"""
+        url = v.strip().rstrip("/")
+        if url.lower().endswith("/login"):
+            url = url[:-6].rstrip("/")
+        return url
     SAP_COMPANY_DB: str
     SAP_USERNAME: str
     SAP_PASSWORD: str

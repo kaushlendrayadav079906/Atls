@@ -41,7 +41,10 @@ class SAPServiceLayerClient:
     """
 
     def __init__(self):
-        self.base_url = settings.SAP_SERVICE_LAYER_URL.rstrip("/")
+        raw_url = settings.SAP_SERVICE_LAYER_URL.strip().rstrip("/")
+        if raw_url.lower().endswith("/login"):
+            raw_url = raw_url[:-6].rstrip("/")
+        self.base_url = raw_url
         self.company_db = settings.SAP_COMPANY_DB
         self.username = settings.SAP_USERNAME
         self.password = settings.SAP_PASSWORD

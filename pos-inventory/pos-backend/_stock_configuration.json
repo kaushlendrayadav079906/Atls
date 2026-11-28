@@ -2221,7 +2221,7 @@
     "po_no": "1326",
     "so_no": "",
     "so_qty": 0.0,
-    "po_qty": 200.0,
+    "po_qty": 0.0,
     "remark_history": [],
     "po_doc_entry": 811,
     "grpo_doc_entry": 747,
@@ -3674,13 +3674,13 @@
     "items_group_code": "112",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-19",
+    "entry_date": "2026-10-20",
     "created_at": "2026-11-16T15:35:50.968244+05:30",
     "updated_at": "2026-07-13 15:40:40",
     "last_submitted_at": null,
     "remark": "PRNO.26271070. 1114. 1132. 1135.",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2026-07-13",
     "so_date": null,
     "po_date": "2026-10-19",
@@ -3688,13 +3688,13 @@
     "po_no": "1373",
     "so_no": "",
     "so_qty": 0.0,
-    "po_qty": 40.0,
+    "po_qty": 0.0,
     "remark_history": [],
     "po_doc_entry": 866,
     "grpo_doc_entry": 762,
     "grpo_line_num": 6,
-    "po_line_num": 8,
-    "row_id": "ENG1749"
+    "po_line_num": 0,
+    "row_id": "ENG1749_762_6"
   },
   {
     "sr_no": 61,
@@ -3734,12 +3734,12 @@
     "po_no": "1332",
     "so_no": "",
     "so_qty": 0.0,
-    "po_qty": 2.0,
+    "po_qty": 0.0,
     "remark_history": [],
     "po_doc_entry": 820,
     "grpo_doc_entry": 743,
     "grpo_line_num": 0,
-    "po_line_num": 1,
+    "po_line_num": 0,
     "row_id": "ENG1834_743_0"
   },
   {
@@ -3905,7 +3905,7 @@
     "last_submitted_at": null,
     "remark": "",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-10",
@@ -3919,7 +3919,7 @@
     "grpo_doc_entry": 737,
     "grpo_line_num": 11,
     "po_line_num": 11,
-    "row_id": "PKG0045"
+    "row_id": "PKG0045_737_11"
   },
   {
     "sr_no": 66,
@@ -3959,12 +3959,12 @@
     "po_no": "1334",
     "so_no": "",
     "so_qty": 0.0,
-    "po_qty": 1.16,
+    "po_qty": 0.0,
     "remark_history": [],
     "po_doc_entry": 822,
     "grpo_doc_entry": 740,
     "grpo_line_num": 19,
-    "po_line_num": 19,
+    "po_line_num": 0,
     "row_id": "RM1147_740_19"
   },
   {
@@ -4265,13 +4265,13 @@
     "items_group_code": "109",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-19",
+    "entry_date": "2026-10-20",
     "created_at": "2026-11-16T15:35:50.968244+05:30",
     "updated_at": "2025-09-17 14:54:49",
     "last_submitted_at": null,
     "remark": "PRNO.26271070. 1114. 1132. 1135.",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-19",
@@ -4285,7 +4285,7 @@
     "grpo_doc_entry": 762,
     "grpo_line_num": 15,
     "po_line_num": 17,
-    "row_id": "CS0529"
+    "row_id": "CS0529_762_15"
   },
   {
     "sr_no": 74,
@@ -4403,13 +4403,13 @@
     "items_group_code": "109",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-16",
+    "entry_date": "2026-10-17",
     "created_at": "2026-11-16T15:35:50.968244+05:30",
     "updated_at": "2025-08-08 12:58:33",
     "last_submitted_at": null,
     "remark": "PRNO.26271138, 1140 &  1141 Dt.09.10, 12.10 And 13.10.2026- Ritwik Maiti And Amit Panja\rSr.No.1 & 2 For Sterlite and remaining for Stock",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-16",
@@ -4423,7 +4423,7 @@
     "grpo_doc_entry": 754,
     "grpo_line_num": 2,
     "po_line_num": 2,
-    "row_id": "CS1285"
+    "row_id": "CS1285_754_2"
   },
   {
     "sr_no": 77,
@@ -4903,13 +4903,13 @@
     "items_group_code": "138",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-15",
+    "entry_date": "2026-10-24",
     "created_at": "2026-11-16T15:35:50.968244+05:30",
     "updated_at": "2025-11-14 14:08:02",
     "last_submitted_at": null,
     "remark": "For Dodhia Industries, Surat",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-15",
@@ -4923,7 +4923,7 @@
     "grpo_doc_entry": 767,
     "grpo_line_num": 3,
     "po_line_num": 3,
-    "row_id": "RM0575"
+    "row_id": "RM0575_767_3"
   },
   {
     "sr_no": 88,
@@ -4963,7 +4963,7 @@
     "po_no": "1201",
     "so_no": "",
     "so_qty": 0.0,
-    "po_qty": 9.8,
+    "po_qty": 0.0,
     "remark_history": [],
     "po_doc_entry": 669,
     "grpo_doc_entry": 749,
@@ -5231,7 +5231,7 @@
     "last_submitted_at": null,
     "remark": "For Stock",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-14",
@@ -5245,7 +5245,7 @@
     "grpo_doc_entry": 746,
     "grpo_line_num": 0,
     "po_line_num": 0,
-    "row_id": "CS0371"
+    "row_id": "CS0371_746_0"
   },
   {
     "sr_no": 95,
@@ -5285,7 +5285,7 @@
     "po_no": "1329",
     "so_no": "",
     "so_qty": 0.0,
-    "po_qty": 1.0,
+    "po_qty": 0.0,
     "remark_history": [],
     "po_doc_entry": 817,
     "grpo_doc_entry": 726,
@@ -5317,13 +5317,13 @@
     "items_group_code": "109",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-19",
+    "entry_date": "2026-10-20",
     "created_at": "2026-11-16T16:42:56.508447+05:30",
     "updated_at": "2025-10-06 10:20:20",
     "last_submitted_at": null,
     "remark": "PRNO.26271070. 1114. 1132. 1135.",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-19",
@@ -5337,7 +5337,7 @@
     "grpo_doc_entry": 762,
     "grpo_line_num": 8,
     "po_line_num": 10,
-    "row_id": "CS1125"
+    "row_id": "CS1125_762_8"
   },
   {
     "sr_no": 97,
@@ -5363,13 +5363,13 @@
     "items_group_code": "109",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-19",
+    "entry_date": "2026-10-20",
     "created_at": "2026-11-16T16:42:56.508447+05:30",
     "updated_at": "2026-01-22 16:19:30",
     "last_submitted_at": null,
     "remark": "PRNO.26271070. 1114. 1132. 1135.",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-19",
@@ -5383,7 +5383,7 @@
     "grpo_doc_entry": 762,
     "grpo_line_num": 16,
     "po_line_num": 18,
-    "row_id": "CS1226"
+    "row_id": "CS1226_762_16"
   },
   {
     "sr_no": 98,
@@ -5409,13 +5409,13 @@
     "items_group_code": "109",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-19",
+    "entry_date": "2026-10-20",
     "created_at": "2026-11-16T16:42:56.508447+05:30",
     "updated_at": "2026-10-06 11:53:31",
     "last_submitted_at": null,
     "remark": "PRNO.26271070. 1114. 1132. 1135.",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2026-10-06",
     "so_date": null,
     "po_date": "2026-10-19",
@@ -5429,7 +5429,7 @@
     "grpo_doc_entry": 762,
     "grpo_line_num": 3,
     "po_line_num": 4,
-    "row_id": "CS1424"
+    "row_id": "CS1424_762_3"
   },
   {
     "sr_no": 99,
@@ -5632,13 +5632,13 @@
     "items_group_code": "138",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-19",
+    "entry_date": "2026-10-20",
     "created_at": "2026-11-16T16:42:56.508447+05:30",
     "updated_at": "2025-08-05 12:39:38",
     "last_submitted_at": null,
     "remark": "PRNO.26271070. 1114. 1132. 1135.",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-19",
@@ -5652,7 +5652,7 @@
     "po_line_num": 13,
     "grpo_doc_entry": 762,
     "grpo_line_num": 11,
-    "row_id": "RM0947"
+    "row_id": "RM0947_762_11"
   },
   {
     "sr_no": 104,
@@ -5856,13 +5856,13 @@
     "items_group_code": "109",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-19",
+    "entry_date": "2026-10-20",
     "created_at": "2026-11-16T16:42:56.508447+05:30",
     "updated_at": "2026-01-22 15:18:13",
     "last_submitted_at": null,
     "remark": "PRNO.26271070. 1114. 1132. 1135.",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-19",
@@ -5876,7 +5876,7 @@
     "po_line_num": 7,
     "grpo_doc_entry": 762,
     "grpo_line_num": 5,
-    "row_id": "CS0057"
+    "row_id": "CS0057_762_5"
   },
   {
     "sr_no": 109,
@@ -6822,7 +6822,7 @@
     "po_no": "1231",
     "so_no": "",
     "so_qty": 0.0,
-    "po_qty": 100.0,
+    "po_qty": 0.0,
     "remark_history": [],
     "po_doc_entry": 703,
     "grpo_doc_entry": 732,
@@ -6868,7 +6868,7 @@
     "po_no": "1323",
     "so_no": "",
     "so_qty": 0.0,
-    "po_qty": 1.0,
+    "po_qty": 0.0,
     "remark_history": [],
     "po_doc_entry": 808,
     "po_line_num": 0,
@@ -7325,7 +7325,7 @@
     "po_no": "1321",
     "so_no": "",
     "so_qty": 0.0,
-    "po_qty": 100.0,
+    "po_qty": 0.0,
     "remark_history": [],
     "po_doc_entry": 806,
     "grpo_doc_entry": 750,
@@ -7401,13 +7401,13 @@
     "items_group_code": "109",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-19",
+    "entry_date": "2026-10-20",
     "created_at": "2026-11-16T16:46:28.001387+05:30",
     "updated_at": "2026-06-15 09:53:21",
     "last_submitted_at": null,
     "remark": "PRNO.26271070. 1114. 1132. 1135.",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-19",
@@ -7421,7 +7421,7 @@
     "po_line_num": 11,
     "grpo_doc_entry": 762,
     "grpo_line_num": 9,
-    "row_id": "CS1137"
+    "row_id": "CS1137_762_9"
   },
   {
     "sr_no": 143,
@@ -7447,13 +7447,13 @@
     "items_group_code": "112",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-07",
+    "entry_date": "2026-10-08",
     "created_at": "2026-11-16T16:46:28.001387+05:30",
     "updated_at": "2025-07-20 16:49:06",
     "last_submitted_at": null,
     "remark": "PRNo.26271133 Dt.06.10.2026 - Amit Panja\r\rFor CNCX014 And CNCX015",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-07",
@@ -7467,7 +7467,7 @@
     "grpo_doc_entry": 733,
     "grpo_line_num": 0,
     "po_line_num": 0,
-    "row_id": "ENG0303"
+    "row_id": "ENG0303_733_0"
   },
   {
     "sr_no": 144,
@@ -7923,7 +7923,7 @@
     "po_no": "1335",
     "so_no": "",
     "so_qty": 0.0,
-    "po_qty": 1.0,
+    "po_qty": 0.0,
     "remark_history": [],
     "po_doc_entry": 823,
     "grpo_doc_entry": 758,
@@ -8281,7 +8281,7 @@
     "last_submitted_at": null,
     "remark": "For Stock",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-23",
@@ -8295,7 +8295,7 @@
     "grpo_doc_entry": 766,
     "grpo_line_num": 3,
     "po_line_num": 3,
-    "row_id": "PS0054"
+    "row_id": "PS0054_766_3"
   },
   {
     "sr_no": 161,
@@ -8321,13 +8321,13 @@
     "items_group_code": "109",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-16",
+    "entry_date": "2026-10-17",
     "created_at": "2026-11-16T16:48:18.679201+05:30",
     "updated_at": "2026-10-16 12:33:07",
     "last_submitted_at": null,
     "remark": "PRNO.26271144 Dt.16.10.2026 - Ritwik Maiti\r\rFor CNCX015 Machine",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-16",
@@ -8341,7 +8341,7 @@
     "grpo_doc_entry": 754,
     "grpo_line_num": 4,
     "po_line_num": 0,
-    "row_id": "CS0128"
+    "row_id": "CS0128_754_4"
   },
   {
     "sr_no": 162,
@@ -8465,7 +8465,7 @@
     "last_submitted_at": null,
     "remark": "For Stock",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2025-01-07",
     "so_date": null,
     "po_date": "2026-10-17",
@@ -8479,7 +8479,7 @@
     "grpo_doc_entry": 755,
     "grpo_line_num": 1,
     "po_line_num": 1,
-    "row_id": "HK0005"
+    "row_id": "HK0005_755_1"
   },
   {
     "sr_no": 165,
@@ -8738,7 +8738,7 @@
     "last_submitted_at": null,
     "remark": "For CNCG010 OD Grinding Machine",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2026-10-13",
     "so_date": null,
     "po_date": "2026-10-13",
@@ -8752,7 +8752,7 @@
     "grpo_doc_entry": 741,
     "grpo_line_num": 0,
     "po_line_num": 0,
-    "row_id": "MSP0412"
+    "row_id": "MSP0412_741_0"
   },
   {
     "sr_no": 171,
@@ -8865,13 +8865,13 @@
     "items_group_code": "109",
     "warehouse_code": "01",
     "is_active": true,
-    "entry_date": "2026-10-19",
+    "entry_date": "2026-10-20",
     "created_at": "2026-11-16T17:04:58.014277+05:30",
     "updated_at": "2026-08-05 11:46:37",
     "last_submitted_at": null,
     "remark": "PRNO.26271070. 1114. 1132. 1135.",
     "last_submitted_by": null,
-    "record_category": "Pending Receipt",
+    "record_category": "Received Stock",
     "item_create_date": "2026-08-05",
     "so_date": null,
     "po_date": "2026-10-19",
@@ -8885,7 +8885,7 @@
     "grpo_doc_entry": 762,
     "grpo_line_num": 0,
     "po_line_num": 1,
-    "row_id": "CS1404"
+    "row_id": "CS1404_762_0"
   },
   {
     "sr_no": 174,
